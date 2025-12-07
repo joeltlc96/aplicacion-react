@@ -1,0 +1,9 @@
+.bordeCard {
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 20px;
+    width: 400px;
+    background-color: #dffcff;
+    box-shadow: 4px 3px 11px 0px rgb(16 94 127 / 40%);
+}

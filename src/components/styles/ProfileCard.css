@@ -1,0 +1,117 @@
+h3 {
+    margin-block-start: 0;
+    margin-block-end: 0;
+}
+
+.profile-card-container {
+    background-color: white;
+    border-radius: 30px;
+    padding: 1.5rem;
+    width: 320px; /* Ancho fijo para mantener la forma de tarjeta móvil */
+    margin: 20px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Sombra suave */
+    font-family: sans-serif;
+}
+
+/* Encabezado */
+.profile-card-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.profile-card-encabezado h3 {
+    font-weight: 800;
+    text-transform: lowercase; /* Texto 'user profile' en minúsculas */
+}
+
+/* Avatar y Nombre */
+.profile-card-avatar-nombre {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Alineado a la izquierda */
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.avatar-mask {
+    clip-path: circle(35px at center); /* 35px radio = 70px ancho */
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+
+.estrellas {
+    color: #8a2be2; /* Color violeta para estrellas */
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+/* Sección de Datos (Cajas) */
+.profile-card-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.dato-fila {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #ccc; /* Borde gris estilo input */
+    border-radius: 8px;
+    padding: 10px;
+    color: #666;
+    font-size: 0.9rem;
+    background-color: #fff;
+}
+
+.icono {
+    font-size: 1.2rem;
+    min-width: 24px;
+    text-align: center;
+    color: #8a2be2; /* Iconos morados */
+}
+
+/* Estilo especial para la dirección (multilínea) */
+.dato-fila.direccion {
+    align-items: flex-start; /* Alinea el icono arriba si hay mucho texto */
+}
+
+.dato-fila.direccion .texto {
+    line-height: 1.4;
+}
+
+/* Botones */
+.profile-card-botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    text-transform: lowercase;
+}
+
+.boton-follow {
+    /* Gradiente morado similar a la imagen */
+    background: linear-gradient(90deg, #9d5ceb 0%, #6b4cff 100%);
+    color: white;
+    box-shadow: 0 4px 10px rgba(107, 76, 255, 0.3);
+}
+
+.boton-message {
+    background: white;
+    border: 2px solid #ccc;
+    color: #666;
+}
